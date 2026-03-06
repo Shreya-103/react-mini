@@ -13,7 +13,13 @@ body{
   align-items: flex-start;
   flex-wrap: nowrap;
   gap: 1.85rem;
-
+}
+.parent{
+  width:100vw;
+  display: flex;
+  flex-direction: row;
+  gap: 1.85rem;
+  flex-wrap: wrap;
 }
 .Card{
   color: black;

@@ -18,14 +18,38 @@ function App() {
       "tag1" : "part-time",
       "tag2" : "0-time",
       "pay" : "$154/hr"
+    },
+    {
+      "logo" : "amazon-logo.jpg",
+      "company" : "Oracle",
+      "position" : "UI/UX Design",
+      "tag1" : "full-time",
+      "tag2" : "full-time",
+      "pay" : "$76/hr"
+    },
+    {
+      "logo" : "amazon-logo.jpg",
+      "company" : "Infosys",
+      "position" : "Khao-peeyo",
+      "tag1" : "full-time",
+      "tag2" : "full-time",
+      "pay" : "$1 crore/hr"
+    },
+    {
+      "logo" : "amazon-logo.jpg",
+      "company" : "Apple",
+      "position" : "App Developer",
+      "tag1" : "full-time",
+      "tag2" : "full-time",
+      "pay" : "$675/hr"
     }
   ]
 
   return (
     <div className="parent">
       {arr.map(function(job){
-     <Cards logo={job.logo} company={job.company} position={job.position} tag1={job.tag1}  tag2={job.tag2} pay={job.pay} button/>
-
+     return (<Cards logo={job.logo} company={job.company} position={job.position} tag1={job.tag1}  tag2={job.tag2} pay={job.pay} button/>
+     )
      })}
     </div>
   )

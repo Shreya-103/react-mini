@@ -4,7 +4,7 @@ const Card = (props) => {
     return (
         <div className='Card'>
             <div className="top">
-              <img src="{props.logo}" alt="amazon-logo" />
+              <img src={props.logo} alt="amazon-logo" />
             </div> 
 
             <div className="center">
