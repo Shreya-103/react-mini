@@ -1,50 +1,33 @@
-import { useState } from 'react'
 import './App.css'
-
+import Cards from './components/Cards'
 function App() {
 
+  const arr = [
+    {
+      "logo" : "amazon-logo.jpg",
+      "company" : "Amazon",
+      "position" : "Web Developer",
+      "tag1" : "full-time",
+      "tag2" : "full-time",
+      "pay" : "$129/hr"
+    },
+    {
+      "logo" : "amazon-logo.jpg",
+      "company" : "Google",
+      "position" : "Sleeping",
+      "tag1" : "part-time",
+      "tag2" : "0-time",
+      "pay" : "$154/hr"
+    }
+  ]
+
   return (
-    <>
-     <div className='parent'>
+    <div className="parent">
+      {arr.map(function(job){
+     <Cards logo={job.logo} company={job.company} position={job.position} tag1={job.tag1}  tag2={job.tag2} pay={job.pay} button/>
 
-        <div className='Card'>
-            <div className="top">
-              <img src="./amazon-logo.jpg" alt="amazon-logo" />
-            </div> 
-
-            <div className="center">
-              <h2>Amazon</h2>
-              <h1>Web Developer</h1>
-              <p>Full-time</p>   <p>Full-time</p>
-            </div>
-
-            <div className="bottom">
-              <h5>$150/hr</h5>
-              <button>Apply Now</button>
-            </div>
-  
-        </div>
-
-          <div className='Card'>
-            <div className="top">
-              <img src="./amazon-logo.jpg" alt="amazon-logo" />
-            </div> 
-
-            <div className="center">
-              <h2>Amazon</h2>
-              <h1>Web Developer</h1>
-              <p>Full-time</p>   <p>Full-time</p>
-            </div>
-
-            <div className="bottom">
-              <h5>$150/hr</h5>
-              <button>Apply Now</button>
-            </div>
-  
-        </div>
-
-     </div>
-    </>
+     })}
+    </div>
   )
 }
 
