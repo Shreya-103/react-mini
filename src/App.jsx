@@ -48,7 +48,8 @@ function App() {
   return (
     <div className="parent">
       {arr.map(function(job){
-     return (<Cards logo={job.logo} company={job.company} position={job.position} tag1={job.tag1}  tag2={job.tag2} pay={job.pay} button/>
+     return (<Cards logo={job.logo} company={job.company} position={job.position} 
+      tag1={job.tag1}  tag2={job.tag2} pay={job.pay} button/>
      )
      })}
     </div>
